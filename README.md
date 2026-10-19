@@ -12,7 +12,7 @@ Each assignment has its own setup instructions and dependencies; see its README 
 
 ## Interactive demo
 
-[Launch the GridWorld Policy Explorer](https://trivik261.github.io/DA6400-Introduction-to-Reinforcement-Learning/)
+[Launch the GridWorld Policy Explorer](https://sharan-s-k.github.io/DA6400-Introduction-to-Reinforcement-Learning/)
 
 The demo runs value iteration in your browser, lets you change the discount factor and water status, and animates stochastic policy rollouts. It needs no backend or install step.
 
