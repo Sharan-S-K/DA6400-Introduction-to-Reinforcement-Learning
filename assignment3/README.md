@@ -54,7 +54,7 @@ Implementation/
 
 ```
 
-Generated plots, videos, and checkpoints are produced by the experiment scripts and are not included in this source snapshot.
+The [17 original plots](Analysis/Plots/) are included. PDF reports are not included. Original videos are available through the [results index](../RESULTS.md#assignment-3). Model checkpoints are not included; experiment scripts generate new outputs when run.
 
 ## Running Experiments
 

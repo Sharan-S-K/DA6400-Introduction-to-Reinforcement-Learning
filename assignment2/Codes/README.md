@@ -38,3 +38,7 @@ python run_all.py --num_seeds 2
 Omit `--num_seeds 2` for the default 15-seed runs. The suite runs the experiment scripts and plotters present in this folder. The standalone implementations have separate setup and run instructions in their own subfolder READMEs.
 
 Generated checkpoints, logs, plots, and videos are not included in this source snapshot.
+
+## Original outputs
+
+See the [results index](../../RESULTS.md#assignment-2) for the original plots and videos hosted on Drive.
